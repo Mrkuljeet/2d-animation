@@ -1,4 +1,4 @@
-# TechCM Creative - 2D Animation (skill)
+# TechKuljeet - 2D Animation (skill)
 
 One skill that makes four kinds of animated video from code: 2D water animation, documentary evidence-board videos, stickman stories, and Ottoman-Empire-style map history videos.
 
